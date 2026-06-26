@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Configurações - Tradutor de Mangá</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Mangá Translator</h2>
+    
+    <div class="setting-group">
+      <label for="mode">Modo de Tradução:</label>
+      <select id="mode">
+        <option value="manual">Manual (Botão)</option>
+        <option value="automatic">Automático</option>
+      </select>
+    </div>
+
+    <div class="setting-group">
+      <label for="sourceLang">Idioma Origem (Imagem):</label>
+      <select id="sourceLang">
+        <option value="eng">Inglês (eng)</option>
+        <option value="jpn">Japonês (jpn)</option>
+        <option value="spa">Espanhol (spa)</option>
+        <option value="chi_sim">Chinês (chi_sim)</option>
+        <option value="kor">Coreano (kor)</option>
+      </select>
+    </div>
+
+    <div class="setting-group">
+      <label for="targetLang">Idioma Destino (Tradução):</label>
+      <select id="targetLang">
+        <option value="pt">Português</option>
+        <option value="en">Inglês</option>
+        <option value="es">Espanhol</option>
+      </select>
+    </div>
+
+    <button id="translateBtn" class="primary-btn">Traduzir Página Agora</button>
+    
+    <!-- Seção de Logs -->
+    <div class="logs-group" style="margin-top: 15px; border-top: 1px solid #eee; padding-top: 10px;">
+      <button id="downloadLogsBtn" class="secondary-btn" style="width: 100%; margin-bottom: 5px;">Baixar Logs de Diagnóstico</button>
+      <button id="clearLogsBtn" class="danger-btn" style="width: 100%; background-color: #dc3545; color: white; border: none; padding: 8px; border-radius: 4px; cursor: pointer;">Limpar Logs</button>
+    </div>
+
+    <div id="status" class="status-message"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
